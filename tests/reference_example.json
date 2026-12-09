@@ -1,0 +1,27 @@
+{
+  "job_id": 17791,
+  "ad": {
+    "title": "Weekend Cash Jobs Part time & Full time.",
+    "company_profile": "",
+    "description": "Weekend Cash Jobs Part time &amp; Full time.No Experience Required And Never Any Fees.Work Anytime 1 To 2 Hrs Daily In Free Time.Earn Easily $400 To $500 Extra Per Day.Totally Free To Join &amp; Suitable For All.Take Action &amp; Get Started Here:-#URL_3642a95d0b2308884802999b8ba4f004b69950c970d00995af84c2270b7b570c#",
+    "requirements": "Totally Free To Join &amp; Suitable For All.",
+    "benefits": "Work Anytime 1 To 2 Hrs Daily In Free Time.",
+    "location": "AU, NSW, Sydney",
+    "department": "",
+    "salary_range": "",
+    "employment_type": "Part-time",
+    "required_experience": "",
+    "required_education": "",
+    "industry": "",
+    "function": "",
+    "telecommuting": 0,
+    "has_company_logo": 0,
+    "has_questions": 0
+  },
+  "expected": {
+    "distilbert": 0.9995859,
+    "lightgbm": 0.997733107212411,
+    "ensemble": 0.9983860547207664
+  },
+  "expected_flag": true
+}

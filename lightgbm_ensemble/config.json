@@ -1,0 +1,16 @@
+{
+    "distilbert_weight": 0.2,
+    "ensemble_threshold": 0.41244150318515155,
+    "distilbert_threshold": 0.97923523,
+    "lightgbm_threshold": 0.4465232412975432,
+    "blend": "sigmoid(w * logit(p_distilbert) + (1 - w) * logit(p_lightgbm))",
+    "selected_groups": [
+        "text_description",
+        "text_company_profile",
+        "text_benefits",
+        "text_requirements",
+        "binary_flags",
+        "cat_required_experience"
+    ],
+    "lightgbm_trees": 532
+}

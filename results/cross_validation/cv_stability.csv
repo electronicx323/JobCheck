@@ -1,0 +1,6 @@
+Fold,Derinio svoris (DistilBERT),LightGBM medžių,MLP geriausia epocha
+0,0.4,289,2
+1,0.25,486,6
+2,0.45,347,10
+3,0.2,420,3
+4,0.35,445,7

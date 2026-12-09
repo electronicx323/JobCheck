@@ -1,0 +1,12 @@
+{
+    "base_model": "distilbert-base-uncased",
+    "max_len": 256,
+    "threshold": 0.9792352318763733,
+    "best_epoch": 4,
+    "learning_rate": 2e-05,
+    "batch_size": 16,
+    "max_epochs": 4,
+    "total_parameters": 66954241,
+    "training_minutes": 5.62,
+    "random_seed": 42
+}

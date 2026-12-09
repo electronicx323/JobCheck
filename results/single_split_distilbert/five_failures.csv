@@ -1,0 +1,6 @@
+Case,job_id,title,Actual,DistilBERT score,DistilBERT prediction,Error type
+1,7371,Front-End Developer,1,0.0013458604,0,False negative
+2,17568,Trainer/Recuiter Specialist,1,0.0063143647,0,False negative
+3,3628,Church Administrator/ Secretary,1,0.9405718,0,False negative
+4,16220,Human Resources Assistant,0,0.98609793,1,False positive
+5,2275,Customer Service/Order Entry,0,0.99957937,1,False positive

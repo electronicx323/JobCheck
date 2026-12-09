@@ -1,0 +1,6 @@
+Case,job_id,fold,actual,LR (v1) score,LR (v1) pred,MLP (v1) score,MLP (v1) pred,DistilBERT score,DistilBERT pred,LightGBM (v2) score,LightGBM (v2) pred,Derinys score,Derinys pred,title,has_company_logo,Error type
+1,9139,1,1,0.0227007170919034,0,7.167501e-06,0,0.00015236755,0,0.0007419489634432,0,0.000499510887509,0,Front-End/JavaScript Engineer,0,False negative
+2,17742,4,1,0.0972150562553753,0,0.004330145,0,0.0027576224,0,0.187745373596227,0,0.046806696497357,0,Intern Project Developer,1,False negative
+3,6387,2,1,0.8297338620790969,1,0.8721488,0,0.95806944,0,0.7877171616958403,1,0.8937069635243212,0,Oil and Gas Operations Manager,0,False negative
+4,3813,1,0,0.8168911422736121,1,0.37049943,0,0.0011559008,0,0.256283570982026,0,0.0766003026239594,1,PT Administrative Assistant/Receptionist,0,False positive
+5,6295,1,0,0.8086789612815468,1,0.9894895,1,0.99895966,1,0.9805208806426458,1,0.9905836552941762,1,Data Entry,0,False positive
